@@ -22,13 +22,13 @@ jobs:
           card: stats
           options: username=ayushxdev01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38bdf8&icon_color=2563eb&text_color=93c5fd&ring_color=1d4ed8
           path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Generate top-langs card
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=ayushxdev01&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=93c5fd
+          options: username=ayushxdev01&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=93c5fd&exclude_repo=project-mapping-system
           path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
