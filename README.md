@@ -183,6 +183,20 @@ Applied advanced NLP pipelines — tokenization, stemming, and vectorization —
 
 ## 💼 Experience
 
+### Software Development Engineer Intern
+**Infiplex Tech Consultancy LLP** — *Swipeframe Carousels*
+`Aug 2026 – Dec 2026`
+
+Worked on Swipeframe, a tool for creating LinkedIn carousels, adding a browser extension that brings articles into it.
+
+- Built the Chrome extension scaffold (Manifest V3) and tested it against the live backend.
+- Developed the extension sign-in flow using Google authentication on Cloudflare Workers.
+- Defined and validated the JSON schema for carousel slide data.
+
+`TypeScript` `JavaScript` `Cloudflare Workers` `D1` `Chrome Extensions`
+
+<br/>
+
 ### Data Science Intern
 **Unified Mentor** — *E-Commerce & Retail Analytics Scope* | Online
 `June 2025 – Aug 2025`
