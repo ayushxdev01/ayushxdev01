@@ -161,21 +161,16 @@ Built a conversational chatbot mapping 27 distinct query intents at 92% accuracy
 </details>
 
 <details>
-<summary><b>🗳️ Satyanetra — Sentiment Analysis System</b> — Python, Google Colab, Kaggle Datasets</summary>
+<summary><b>🎠 Swipeframe Carousels</b> — TypeScript, Chrome Extension (MV3), Cloudflare Workers, D1</summary>
 <br/>
 
-A machine learning text classification system built to evaluate public sentiment on government initiatives, submitted for Smart India Hackathon (SIH-2025).
+A tool for creating LinkedIn carousels. As part of my internship at Infiplex, I worked on the browser extension that brings articles into it.
 
-| Metric | Detail |
+| Area | My work |
 |:-------|:-------|
-| **Stack** | Python, Google Colab, Kaggle Datasets, NLP |
-| **Scale** | 12,456+ distinct public commentary records analyzed |
-| **Performance** | 95% sentiment classification accuracy |
-| **Security** | Data anonymization for public commentary processing |
-| **Impact** | +20% improvement in opinion-mapping precision via ensemble methods |
-| **Repository** | [github.com/ayushxdev01](https://github.com/ayushxdev01) |
-
-Applied advanced NLP pipelines — tokenization, stemming, and vectorization — combined with optimized ensemble classification methods to accurately map public opinion at scale.
+| **Extension** | Chrome extension scaffold (Manifest V3), tested against the live backend |
+| **Sign-in** | Extension sign-in flow using Google authentication |
+| **Data** | JSON schema and validation for carousel slides |
 
 </details>
 
@@ -242,9 +237,9 @@ Designed embedded hardware and firmware systems for EV telemetry, optimizing for
 
 ## 📜 Certifications
 
-**Udemy**
+**Programming Pathshala**
 
-![Python Bootcamp](https://img.shields.io/badge/Python%20Programming%20Bootcamp-Udemy-1d4ed8?style=for-the-badge&logo=udemy&logoColor=white)
+![AI/ML Engineering Bootcamp](https://img.shields.io/badge/AI%2FML%20Engineering%20%26%20Problem%20Solving%20Bootcamp-Programming%20Pathshala%20%7C%20Jul%202026-1d4ed8?style=for-the-badge)
 
 **CodeTantra**
 
